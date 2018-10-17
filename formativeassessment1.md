@@ -5,27 +5,31 @@
 | Question|Awarded<br>(1-5)|
 |:--|--|
 |Did the team make small, frequent commits to the project SCM? Are all team members contributing to the SCM?|5|
-| Did each commit have an informative log message that had a one sentence summary, explained the rationale for the change in more detail, with a reference to the relevant ticket in the issue management system?||
-|Is the project SCM appropriately organised according to project/language conventions?  Are there non-configuration items in the repository (e.g. binaries, compiled documentation)?||
-|Does the team have established practices for managing concurrent development and conflict resolution, such as feature branching?||
+| Did each commit have an informative log message that had a one sentence summary, explained the rationale for the change in more detail, with a reference to the relevant ticket in the issue management system?|3|
+|Is the project SCM appropriately organised according to project/language conventions?  Are there non-configuration items in the repository (e.g. binaries, compiled documentation)?|5|
+|Does the team have established practices for managing concurrent development and conflict resolution, such as feature branching?|5|
 |Other/discretion||
 
 ### Comment
-Q1: All team members are contributing to the project and have made small and frequent commits.
-Q2: 
+Q1: All team members are contributing to the project and have made small and frequent commits.  
+Q2: All commits have descriptive enough messages. However, the rationale is not explained in detail(although it is evident enough) and there are no references to the relevant tickets.  
+Q3: There are no concrete project/language conventions yet. There are no binaries in the project. Also, there is an uploaded .gitignore file that contains general setup which guards against binaries and other non-configuration items.  
+Q4: The team has set up a Contributing.md file which describes the way a member can contribute to the project effectively.  
 ---
 
 ## Project Planning
 
 | Question|Awarded<br>(1-5)|
 |:--|--|
-|Are the details of ticket (ownership, milestones, issue type, priority etc.) complete in the issue management system?  Are there milestones for each iteration of the project with associated tickets?	||
-|Are tickets frequently updated during the course of the iteration as tasks are completed, or mostly towards the end of the iteration? Are new tickets created as needed throughout the iteration?	||
+|Are the details of ticket (ownership, milestones, issue type, priority etc.) complete in the issue management system?  Are there milestones for each iteration of the project with associated tickets?	|4|
+|Are tickets frequently updated during the course of the iteration as tasks are completed, or mostly towards the end of the iteration? Are new tickets created as needed throughout the iteration?	|5|
 |Did the team make realistic estimates of the effort required for the iteration (i.e. were all objectives achieved?)  If not, did the team actively manage the project plan and identify low priority tasks to be removed from the iteration?||
 |Does the project have a wiki page containing key details such as a summary of the project, the locations of issue trackers and SCM systems, and team member contact details and responsibilities?||
 |Other/discretion||
 
 ### Comment
+Q1: All issues, besides 2, have an owner and have been assigned to a milestone. Priorities have not been set up yet. Milestones have been created properly and all issues, besides 2, have been assigned to the appropriate ones.  
+Q2: Issues are frequently updated and closed as soon as they are resolved. New issues are, indeed, created when a new task is defined.
 
 ---
 
