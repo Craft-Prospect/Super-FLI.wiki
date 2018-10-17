@@ -10,7 +10,7 @@
 |Does the team have established practices for managing concurrent development and conflict resolution, such as feature branching?|5|
 |Other/discretion||
 
-### Comment   
+### Comments   
 Q1: All team members are contributing to the project and have made small and frequent commits.  
 Q2: All commits have descriptive enough messages. However, the rationale is not explained in detail(although it is evident enough) and there are no references to the relevant tickets.  
 Q3: There are no concrete project/language conventions yet. There are no binaries in the project. Also, there is an uploaded .gitignore file that contains general setup which guards against binaries and other non-configuration items.  
@@ -27,7 +27,7 @@ Q4: The team has set up a Contributing.md file which describes the way a member 
 |Does the project have a wiki page containing key details such as a summary of the project, the locations of issue trackers and SCM systems, and team member contact details and responsibilities?|5|
 |Other/discretion|
 
-### Comment    
+### Comments    
 Q1: All issues have an owner and have been assigned to a milestone. Priorities have not been set up yet. Milestones have been created properly and all issues have been assigned to the appropriate ones.      
 Q2: Issues are frequently updated and closed as soon as they are resolved. New issues are, indeed, created when a new task is defined.  
 Q3: The team has just received their project so no realistic estimates have been made yet or needed to be made. Moreover, the first iteration has not yet finished. Tickets are constantly being added and resolved, though.    
