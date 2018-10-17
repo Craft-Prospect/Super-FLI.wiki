@@ -30,7 +30,7 @@ Q4: The team has set up a Contributing.md file which describes the way a member 
 ### Comment    
 Q1: All issues have an owner and have been assigned to a milestone. Priorities have not been set up yet. Milestones have been created properly and all issues have been assigned to the appropriate ones.      
 Q2: Issues are frequently updated and closed as soon as they are resolved. New issues are, indeed, created when a new task is defined.  
-Q3: The team has just received its project so no realistic estimates have been made yet or needed to be made. Moreover, the first iteration has not yet finished. Tickets are constantly being added and resolved, though.    
+Q3: The team has just received their project so no realistic estimates have been made yet or needed to be made. Moreover, the first iteration has not yet finished. Tickets are constantly being added and resolved, though.    
 Q4: The team has a wiki page describing the project, the contact details of each member and their respective responsibilities. 
 ---
 
