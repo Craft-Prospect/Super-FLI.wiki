@@ -24,15 +24,14 @@ Q4: The team has set up a Contributing.md file which describes the way a member 
 |Are the details of ticket (ownership, milestones, issue type, priority etc.) complete in the issue management system?  Are there milestones for each iteration of the project with associated tickets?	|4|
 |Are tickets frequently updated during the course of the iteration as tasks are completed, or mostly towards the end of the iteration? Are new tickets created as needed throughout the iteration?	|5|
 |Did the team make realistic estimates of the effort required for the iteration (i.e. were all objectives achieved?)  If not, did the team actively manage the project plan and identify low priority tasks to be removed from the iteration?|N/A|
-|Does the project have a wiki page containing key details such as a summary of the project, the locations of issue trackers and SCM systems, and team member contact details and responsibilities?|N/A|
+|Does the project have a wiki page containing key details such as a summary of the project, the locations of issue trackers and SCM systems, and team member contact details and responsibilities?|5|
 |Other/discretion|
-|They have created a wiki page with their individual contact details. Tickets are constantly being added and resolved. |5|
 
 ### Comment    
-Q1: All issues, besides 2, have an owner and have been assigned to a milestone. Priorities have not been set up yet. Milestones have been created properly and all issues, besides 2, have been assigned to the appropriate ones.      
+Q1: All issues have an owner and have been assigned to a milestone. Priorities have not been set up yet. Milestones have been created properly and all issues have been assigned to the appropriate ones.      
 Q2: Issues are frequently updated and closed as soon as they are resolved. New issues are, indeed, created when a new task is defined.  
-Q3: The team has not received its project so no realistic estimates have been made or needed to be made. Moreover, the first iteration has not yet finished. Tickets are constantly being added and resolved, though. Again, no priorities have been set up yet.   
-Q4: The team has a wiki page describing the contact details of each member. They have not yet assigned their roles and responsibilities because they have not received their project yet.
+Q3: The team has just received its project so no realistic estimates have been made yet or needed to be made. Moreover, the first iteration has not yet finished. Tickets are constantly being added and resolved, though.    
+Q4: The team has a wiki page describing the project, the contact details of each member and their respective responsibilities. 
 ---
 
 ## Quality Assurance - N/A
