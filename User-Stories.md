@@ -1,5 +1,5 @@
-** *Functional* **   
-
+** *Functional* **            
+       
 **As** Craft Prospect , **we want** to have a neural network game, **so that** we can show the power of neural networks
 
 **As** Craft Prospect, **we want** to have the Neural network respond in real time, **so that** users have something to compete against
@@ -10,7 +10,9 @@
 
 **As** a User, **I want** to educated on neural networks, **so that** I understand Craft Prospect technologies 
 
-** *Non-Functional* **
+       
+** *Non-Functional* **    
+     
 
 **As** Craft Prospect, **we want** to have a fun arcade game, **so that** clients can be attracted to our stand
 
