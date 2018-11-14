@@ -58,15 +58,14 @@ Q5: Points for building the dissertation successfully, fixing broken builds imme
 | Question|Awarded<br>(1-5)|
 |:--|--|
 |Has the team elicited and documented software process issues during a retrospective?  Did all team members contribute to the retrospective?|5|
-|Have software process problems been thoroughly analysed by the team, e.g. by using a -whys or other root cause analysis technique?	||
-|Have the team identified process improvement actions?  Have these been documented and assigned to a team member for monitoring/completion?	||
-|Have results from previous software process improvement actions been evaluated and acted upon?	||
+|Have software process problems been thoroughly analysed by the team, e.g. by using a -whys or other root cause analysis technique?	|5|
+|Have the team identified process improvement actions?  Have these been documented and assigned to a team member for monitoring/completion?	|5|
+|Have results from previous software process improvement actions been evaluated and acted upon?	|4|
 |Other/discretion||
 
 ### Comments    
 Q1: They have been continuously gathering requirements and documenting their process. They have all participated during retrospectives.
-Q2: Every broken build was fixed right away and no features have been added in the meantime.   
-Q3: The team has performed code reviews. But not pair programming as no actual development has been done yet.   
-Q4: The test suite only builds and tests the dissertation as no actual development has been done yet.   
-Q5: Points for building the dissertation successfully, fixing broken builds immediately and configuring the CI.
+Q2: They have identified and agreed upon problems related to better issue management(to know the progress of an issue) and team meeting scheduling, but nothing software-related.   
+Q3: There have been some problems related to better issue management and team meeting scheduling. Issues have been created and assigned to members. For example, better issue management can be improved by adding labels to issues.      
+Q4: Other problems with issues, such as people and milestone assignment, have been resolved and now every issue is properly maintained(with the exception of time estimation).
 ---
