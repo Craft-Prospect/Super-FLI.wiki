@@ -11,7 +11,7 @@
 |Other/discretion||
 
 ### Comments   
-Q1: All team members contributed to the project and made small and frequent commits. Vishrut, however, did not have many commits as he was working on extending own neural network but he participated in other gitlab-related management issues.  
+Q1: All team members have contributed to the project and made small and frequent commits. Vishrut, however, did not have many commits as he was working on extending own neural network but he participated in other gitlab-related management issues.  
 Q2: All commits have descriptive enough messages. However, the rationale is not explained in all of them and there are no references to the relevant tickets.  
 Q3: There are two Python binaries in the project. Even though there is a gitignore file that contains guards against binaries and non-config items, Python binaries are not explicitly enlisted there.   
 Q4: The team has set up a Contributing.md file which describes the way a member can contribute to the project effectively. There are established branching strategies, followed by all team members.  
@@ -23,32 +23,37 @@ Q4: The team has set up a Contributing.md file which describes the way a member 
 |:--|--|
 |Are the details of ticket (ownership, milestones, issue type, priority etc.) complete in the issue management system?  Are there milestones for each iteration of the project with associated tickets?	|4|
 |Are tickets frequently updated during the course of the iteration as tasks are completed, or mostly towards the end of the iteration? Are new tickets created as needed throughout the iteration?	|5|
-|Did the team make realistic estimates of the effort required for the iteration (i.e. were all objectives achieved?)  If not, did the team actively manage the project plan and identify low priority tasks to be removed from the iteration?|N/A|
+|Did the team make realistic estimates of the effort required for the iteration (i.e. were all objectives achieved?)  If not, did the team actively manage the project plan and identify low priority tasks to be removed from the iteration?|4|
 |Does the project have a wiki page containing key details such as a summary of the project, the locations of issue trackers and SCM systems, and team member contact details and responsibilities?|5|
 |Other/discretion|
 
 ### Comments    
-Q1: All issues have an owner and have been assigned to a milestone. Priorities have not been set up yet. Milestones have been created properly and all issues have been assigned to the appropriate ones.      
-Q2: Issues are frequently updated and closed as soon as they are resolved. New issues are, indeed, created when a new task is defined.  
-Q3: The team has just received their project so no realistic estimates have been made yet or needed to be made. Moreover, the first iteration has not yet finished. Tickets are constantly being added and resolved, though.    
-Q4: The team has a wiki page describing the project, the contact details of each member and their respective responsibilities. 
+Q1: Priorities/labels have not been set up yet.   
+Q2: Everything has been maintained properly and up-to-date.   
+Q3: Issues were kept track of and closed when their purpose had been resolved. However, not all of them weere closed before the estimated due date. Milestones have also been resolved.    
+Q4: The team has a wiki page describing the project, the contact details of each member and their respective responsibilities.   
 ---
 
-## Quality Assurance - N/A
+## Quality Assurance
 
 | Question|Awarded<br>(1-5)|
 |:--|--|
-|Was every commit tested in a continuous integration environment by executing an automated regression test suite? ||
-|Do the team immediately fix any broken builds report by the CI environment, or are new features added despite broken builds?||
-|Do the team perform code reviews?  Has the team tried pair programming to actively review code?||
-|Is the test suite effective (look for evidence from code coverage and/or mutation testing metrics)?  Does the build/test cycle execute quickly (less than 10 minutes).	||
+|Was every commit tested in a continuous integration environment by executing an automated regression test suite? |5|
+|Do the team immediately fix any broken builds report by the CI environment, or are new features added despite broken builds?|5|
+|Do the team perform code reviews?  Has the team tried pair programming to actively review code?|4|
+|Is the test suite effective (look for evidence from code coverage and/or mutation testing metrics)?  Does the build/test cycle execute quickly (less than 10 minutes).	|N/A|
 |Other/Discretion||
+|Dissertation build + CI configuration|5|
 
-### Comments
-
+### Comments    
+Q1: CI has been set up and working successfully. Every commit was tested and the suite was run.  
+Q2: Every broken build was fixed right away and no features have been added in the meantime.   
+Q3: The team has performed code reviews. But not pair programming as no actual development has been done yet.   
+Q4: The test suite only builds and tests the dissertation as no actual development has been done yet.   
+Q5: Points for building the dissertation successfully, fixing broken builds immediately and configuring the CI.
 ---
 
-## Process Improvement - N/A
+## Process Improvement
 
 | Question|Awarded<br>(1-5)|
 |:--|--|
