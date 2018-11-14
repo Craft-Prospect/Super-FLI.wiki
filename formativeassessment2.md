@@ -57,12 +57,16 @@ Q5: Points for building the dissertation successfully, fixing broken builds imme
 
 | Question|Awarded<br>(1-5)|
 |:--|--|
-|Has the team elicited and documented software process issues during a retrospective?  Did all team members contribute to the retrospective?||
+|Has the team elicited and documented software process issues during a retrospective?  Did all team members contribute to the retrospective?|5|
 |Have software process problems been thoroughly analysed by the team, e.g. by using a -whys or other root cause analysis technique?	||
 |Have the team identified process improvement actions?  Have these been documented and assigned to a team member for monitoring/completion?	||
 |Have results from previous software process improvement actions been evaluated and acted upon?	||
 |Other/discretion||
 
-### Comments
-
+### Comments    
+Q1: They have been continuously gathering requirements and documenting their process. They have all participated during retrospectives.
+Q2: Every broken build was fixed right away and no features have been added in the meantime.   
+Q3: The team has performed code reviews. But not pair programming as no actual development has been done yet.   
+Q4: The test suite only builds and tests the dissertation as no actual development has been done yet.   
+Q5: Points for building the dissertation successfully, fixing broken builds immediately and configuring the CI.
 ---
