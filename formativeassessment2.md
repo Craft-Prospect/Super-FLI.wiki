@@ -1,4 +1,4 @@
-# Formative Assessment 1
+# Formative Assessment 2
 
 ## Change Management
 
@@ -6,15 +6,15 @@
 |:--|--|
 |Did the team make small, frequent commits to the project SCM? Are all team members contributing to the SCM?|5|
 | Did each commit have an informative log message that had a one sentence summary, explained the rationale for the change in more detail, with a reference to the relevant ticket in the issue management system?|3|
-|Is the project SCM appropriately organised according to project/language conventions?  Are there non-configuration items in the repository (e.g. binaries, compiled documentation)?|5|
+|Is the project SCM appropriately organised according to project/language conventions?  Are there non-configuration items in the repository (e.g. binaries, compiled documentation)?|4|
 |Does the team have established practices for managing concurrent development and conflict resolution, such as feature branching?|5|
 |Other/discretion||
 
 ### Comments   
-Q1: All team members are contributing to the project and have made small and frequent commits.  
-Q2: All commits have descriptive enough messages. However, the rationale is not explained in detail(although it is evident enough) and there are no references to the relevant tickets.  
-Q3: There are no concrete project/language conventions yet. There are no binaries in the project. Also, there is an uploaded .gitignore file that contains general setup which guards against binaries and other non-configuration items.  
-Q4: The team has set up a Contributing.md file which describes the way a member can contribute to the project effectively.  
+Q1: All team members contributed to the project and made small and frequent commits. Vishrut, however, did not have many commits as he was working on extending own neural network but he participated in other gitlab-related management issues.  
+Q2: All commits have descriptive enough messages. However, the rationale is not explained in all of them and there are no references to the relevant tickets.  
+Q3: There are two Python binaries in the project. Even though there is a gitignore file that contains guards against binaries and non-config items, Python binaries are not explicitly enlisted there.   
+Q4: The team has set up a Contributing.md file which describes the way a member can contribute to the project effectively. There are established branching strategies, followed by all team members.  
 ---
 
 ## Project Planning
