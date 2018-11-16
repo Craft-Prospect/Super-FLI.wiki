@@ -64,7 +64,7 @@ Q5: Points for building the dissertation successfully, fixing broken builds imme
 |Other/discretion||
 
 ### Comments    
-Q1: They have been continuously gathering requirements and documenting their process. They have all participated during retrospectives.
+Q1: They have been continuously gathering requirements and documenting their process. They have all participated during retrospectives.   
 Q2: They have identified and agreed upon problems related to better issue management(to know the progress of an issue) and team meeting scheduling, but nothing software-related.   
 Q3: There have been some problems related to better issue management and team meeting scheduling. Issues have been created and assigned to members. For example, better issue management can be improved by adding labels to issues.      
 Q4: Other problems with issues, such as people and milestone assignment, have been resolved and now every issue is properly maintained(with the exception of time estimation).
