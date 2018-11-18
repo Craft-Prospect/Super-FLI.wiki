@@ -1,4 +1,4 @@
-# Team Organisation
+# Home
 
 The aim of this project is to create a Neural Network Powered arcade game based on Satellite's and identifying emergencies/points of interest on satellites images 
 
