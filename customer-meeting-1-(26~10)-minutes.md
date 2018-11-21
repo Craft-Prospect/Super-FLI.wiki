@@ -50,3 +50,5 @@
 **Deliverables:**  
 • More formal report on hardware options  
 • Flesh-out game proposals (Tuesday)  
+
+[Meeting_1__26-10__MINUTES.pdf](uploads/913a8cc5fcded2e0ff9591e67df75faf/Meeting_1__26-10__MINUTES.pdf)
