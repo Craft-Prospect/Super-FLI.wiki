@@ -1,4 +1,5 @@
 **Agenda Meeting 1**  
+  
 • Cabinet  
 &nbsp;&nbsp;&nbsp;&nbsp;◦ 3D printing vs building our self vs pre made
 &nbsp;&nbsp;&nbsp;&nbsp;◦ Materials  
@@ -19,8 +20,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;◦ Go through each game  
 &nbsp;&nbsp;&nbsp;&nbsp;◦ show wire frame  
 &nbsp;&nbsp;&nbsp;&nbsp;◦ More or Less educational?  
+
 • Decide on a game  
 &nbsp;&nbsp;&nbsp;&nbsp;◦ get first rough requirements from the game  
+
 • Regular meeting day/time  
 
 *After discussion with Murray:*   
