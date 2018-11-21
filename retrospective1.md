@@ -15,7 +15,7 @@ We **lacked** the following processes that we planned on having:
 *  Conveying if people could attend meetings/would be late
 *  Merge reviews were a token effort. No one read through the changes properly
 
-We felted we needed the following processes **(Longed for):**
+We felt we needed the following processes **(Longed for):**
 *  Board for progress tracking, so we can visualise what is the progress is
 *  Commenting on issues to track what is going on throughout the life cycle of the issue
 *  A collective document of tutorials people are using, so other people can read them/follow them
