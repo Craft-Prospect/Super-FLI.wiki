@@ -1,6 +1,7 @@
-**Meeting 3 - 14/11/18**
-*Everyone present*
-**Recap:**
+**Meeting 3 - 14/11/18**  
+*Everyone present*  
+
+**Recap:**  
 • Discussed what we have done so far (as per slides)  
 &nbsp;&nbsp;&nbsp;&nbsp;▪ Revised outcome of previous meetings
   
