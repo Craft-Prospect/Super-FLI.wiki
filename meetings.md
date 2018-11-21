@@ -4,6 +4,7 @@
 
 *Minutes:*  
 * [Customer Meeting 0 (17-10)](Customer-Meeting-0-(17~10))
+[Customer Meeting 1 (26-10)](ustomer-meeting-1-(26~10)-minutes)
  
 
 **Internal meetings:**
