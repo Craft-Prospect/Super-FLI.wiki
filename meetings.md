@@ -1,4 +1,8 @@
 **Customer meetings:**  
+*Agendas*:  
+
+*Minutes:*  
+[Customer Meeting 0 (17-10)](Customer-Meeting-0-(17~10))
  
 
 **Internal meetings:**
