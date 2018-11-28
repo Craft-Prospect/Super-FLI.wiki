@@ -19,3 +19,6 @@
 **As** a User, **we want** to be able to play it in a minute or two, **so that** I don’t waste too much time or get bored
 
 **As** Craft Prospect, **we want** to make it for as cheap as possible, **so that** as a start-up, we can afford it
+
+
+[User_Stories.odt](uploads/139ada5806b9c2f11585f2cf88725b48/User_Stories.odt)
