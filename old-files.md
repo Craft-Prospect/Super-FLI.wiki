@@ -1,4 +1,4 @@
-**Old proposals:**
+**Old proposals:**  
 [project_proposals.pdf](uploads/c88af2f1a77cd31b173867418061a062/project_proposals.pdf)
 
 [Game_Proposals.pdf](uploads/ecb26de38d25a04dceb37ed055115c4a/Game_Proposals.pdf)
