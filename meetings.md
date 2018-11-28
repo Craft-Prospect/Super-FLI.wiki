@@ -18,5 +18,3 @@
 * [Internal Meeting 3 (7-11)](internal-meeting-3-(28~11)-minutes)
 * [Internal Meeting 4 (28-11)](internal-meeting-4-(21~11)-minutes)
 * [Internal Meeting 5 (28-11)](internal-meeting-5-(28~11)-minutes) 
-
-*Currently agenda and minutes are in odt documents in Repository. Transferring over to here in next few days*
