@@ -3,6 +3,7 @@
 * [Customer Meeting 1 (26-10)](customer-meeting-1-(26~10)-agenda) 
 * [Customer Meeting 2 (6-11)](customer-meeting-2-(6~11)-agenda)
 * [Customer Meeting 3 (14-11)](customer-meeting-3-(14~11)-agenda)
+* [Customer Meeting 4 (5-12)](customer-meeting-4-(5~12)- agenda)
 
 *Minutes:*  
 * [Customer Meeting 0 (17-10)](Customer-Meeting-0-(17~10))  
