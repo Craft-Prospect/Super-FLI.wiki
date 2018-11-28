@@ -12,3 +12,6 @@
 [hardwareproposal.pdf](uploads/e505b4a93e2c15f3e6c980b6b004ae02/hardwareproposal.pdf)
 
 [hardwareIdeas.odt](uploads/68bd31dc5f2066df298d50d2c52366c0/hardwareIdeas.odt)
+
+**Other info:**
+[RaspberryPi_overview.pdf](uploads/390b16916df3ab440c7f09000055dc1e/RaspberryPi_overview.pdf)
