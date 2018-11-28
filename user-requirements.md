@@ -21,3 +21,6 @@
 *  Game gets more difficult as it progresses - Medium - Such as scrolling faster or the NN competitor getting faster
 
 * Run as web app on company homepage - Low - 
+
+
+[Game_Requirements.ods](uploads/a2212d396cf009bf19cca59d176e6d0a/Game_Requirements.ods)
