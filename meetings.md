@@ -1,16 +1,12 @@
-**Customer meetings:**  
-*Agendas*: 
-* [Customer Meeting 1 (26-10)](customer-meeting-1-(26~10)-agenda) 
-* [Customer Meeting 2 (6-11)](customer-meeting-2-(6~11)-agenda)
-* [Customer Meeting 3 (14-11)](customer-meeting-3-(14~11)-agenda)
-* [Customer Meeting 4 (5-12)](customer-meeting-4-(5~12)-agenda)
+### **Customer meetings**  
 
-*Minutes:*  
-* [Customer Meeting 0 (17-10)](Customer-Meeting-0-(17~10))  
-* [Customer Meeting 1 (26-10)](Customer-meeting-1-(26~10)-minutes)
-* [Customer Meeting 2 (6-11)](customer-meeting-3-(6~11)-minutes)
-* [Customer Meeting 3 (14-11)](customer-meeting-3-(14~11)-minutes)  
- 
+| Date  | Agendas | Minutes |  
+| ------| ------ | ------- |
+| 17-10 |        | [Customer Meeting 0](Customer-Meeting-0-(17~10))|    |
+| 26-10 | [Customer Meeting 1](customer-meeting-1-(26~10)-agenda) | [Customer Meeting 1](Customer-meeting-1-(26~10)-minutes) |
+| 06-11  | [Customer Meeting 2](customer-meeting-2-(6~11)-agenda)  | [Customer Meeting 2](customer-meeting-3-(6~11)-minutes) |
+| 14-11 | [Customer Meeting 3](customer-meeting-3-(14~11)-agenda) | [Customer Meeting 3](customer-meeting-3-(14~11)-minutes) |
+| 05-12  | [Customer Meeting 4](customer-meeting-4-(5~12)-agenda)  | |
 
 **Internal meetings:**
 
