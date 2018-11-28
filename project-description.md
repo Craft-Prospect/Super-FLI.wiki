@@ -1,5 +1,7 @@
 **Contents:**  
 * [Project brief](project-brief)  
 * [Game Wireframes](Game-Wireframes)  
-* [Game Video](game-demo-video)  
+* [Game Video](game-demo-video) 
+* [User requirements](user-requirements)
+* [User stories](User-Stories) 
 * [Old Files](old-files)  
