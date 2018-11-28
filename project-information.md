@@ -23,3 +23,6 @@ Additional coding roles will be assigned after initial project design and planni
 *  Using Facebook messenger for informal communication  
 *  Using OneCalendar for setting meetings
 *  Emailing Murray Ireland - *Craft Prospect*
+
+
+[Initial brief](initial-project-brief)
