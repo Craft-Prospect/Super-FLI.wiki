@@ -8,3 +8,6 @@
 ![GameOver](uploads/f0d715f0d6e215fee92aa5b218a0d1b3/GameOver.png)
 
 **NB:** There will be additional wireframes generated for Game Menu and High-score menu etc at a later date
+
+
+[NN_consideration.odp](uploads/729da9b5721c542d3dc2d4a09eb8d96f/NN_consideration.odp)
