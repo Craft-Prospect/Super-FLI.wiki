@@ -1,4 +1,4 @@
-# Formative Assessment 2
+# Formative Assessment 3
 
 ## Change Management
 
@@ -11,10 +11,7 @@
 |Other/discretion||
 
 ### Comments   
-Q1: All team members have contributed to the project and made small and frequent commits. Vishrut, however, did not have many commits as he was working on extending own neural network but he participated in other gitlab-related management issues.  
-Q2: All commits have descriptive enough messages. However, the rationale is not explained in all of them and there are no references to the relevant tickets.  
-Q3: There are two Python binaries in the project. Even though there is a gitignore file that contains guards against binaries and non-config items, Python binaries are not explicitly enlisted there.   
-Q4: The team has set up a Contributing.md file which describes the way a member can contribute to the project effectively. There are established branching strategies, followed by all team members.  
+Q1: All team members have contributed to the project and made small and frequent commits. Vishrut, however, did not have many commits as he was working on extending own neural network but he participated in other gitlab-related management issues.   
 ---
 
 ## Project Planning
@@ -29,9 +26,6 @@ Q4: The team has set up a Contributing.md file which describes the way a member 
 
 ### Comments    
 Q1: Priorities/labels have not been set up yet.   
-Q2: Everything has been maintained properly and up-to-date.   
-Q3: Issues were kept track of and closed when their purpose had been resolved. However, not all of them weere closed before the estimated due date. Milestones have also been resolved.    
-Q4: The team has a wiki page describing the project, the contact details of each member and their respective responsibilities.   
 ---
 
 ## Quality Assurance
@@ -47,10 +41,6 @@ Q4: The team has a wiki page describing the project, the contact details of each
 
 ### Comments    
 Q1: CI has been set up and working successfully. Every commit was tested and the suite was run.  
-Q2: Every broken build was fixed right away and no features have been added in the meantime.   
-Q3: The team has performed code reviews. But not pair programming as no actual development has been done yet.   
-Q4: The test suite only builds and tests the dissertation as no actual development has been done yet.   
-Q5: Points for building the dissertation successfully, fixing broken builds immediately and configuring the CI.
 ---
 
 ## Process Improvement
@@ -65,7 +55,4 @@ Q5: Points for building the dissertation successfully, fixing broken builds imme
 
 ### Comments    
 Q1: They have been continuously gathering requirements and documenting their process. They have all participated during retrospectives.   
-Q2: They have identified and agreed upon problems related to better issue management(to know the progress of an issue) and team meeting scheduling, but nothing software-related.   
-Q3: There have been some problems related to better issue management and team meeting scheduling. Issues have been created and assigned to members. For example, better issue management can be improved by adding labels to issues.      
-Q4: Other problems with issues, such as people and milestone assignment, have been resolved and now every issue is properly maintained(with the exception of time estimation).
 ---
