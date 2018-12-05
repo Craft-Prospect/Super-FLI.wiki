@@ -11,8 +11,8 @@
 |Other/discretion||
 
 ### Comments   
-Q1: All team members have contributed to the project and made small and frequent commits.
-Q2: Every commit had an informative message, with rationale. No ticket references, however.   
+Q1: All team members have contributed to the project and made small and frequent commits.   
+Q2: Every commit had an informative message, with rationale. No ticket references, however.     
 Q3: Everything is appropriately organised. There are no binaries and no irrelevant information there. The .gitignore is set up.   
 Q4: Yes, the team has set those up. There are feature branches for concurrent development.    
 ---
