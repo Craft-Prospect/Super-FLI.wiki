@@ -58,9 +58,12 @@ Q4: The test suite only builds and tests the dissertation. The team is yet to te
 |Has the team elicited and documented software process issues during a retrospective?  Did all team members contribute to the retrospective?|5|
 |Have software process problems been thoroughly analysed by the team, e.g. by using a -whys or other root cause analysis technique?	|5|
 |Have the team identified process improvement actions?  Have these been documented and assigned to a team member for monitoring/completion?	|5|
-|Have results from previous software process improvement actions been evaluated and acted upon?	|4|
+|Have results from previous software process improvement actions been evaluated and acted upon?	|5|
 |Other/discretion||
 
 ### Comments    
-Q1: They have been continuously gathering requirements and documenting their process. They have all participated during retrospectives.   
+Q1: They have elicited requirements and documented their process extensively. They have all participated during retrospectives.   
+Q2: Yes, they have identified problems with frequent and comprehensive communication, and have realised they did not populate the wiki page set up for learning materials with such.   
+Q3: Yes, they have agreed to set up a planning poker Slack bot to facilitate effective planning during the holidays and to write more frequent comments in the respective Slack channels to further keep track of their progress and keep everyone up-to-date. Also, they have agreed to mention only useful tutorials they have gone through.   
+Q4: Yes, the needed Slack stand-up bot from the last iteration has been set up and used twice per week every week. The GitLab board has been fully set up with labels and priorities added. Additional channels have been set up on Slack for NNs and Rasp Pi. The team has realised the calendar(mentioned in the previous retrospective) was not needed so they didn't set it up. Instead, meetings have been agreed upon on Slack.   
 ---
