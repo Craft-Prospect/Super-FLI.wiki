@@ -37,4 +37,4 @@ We felt we needed the following processes **(Longed for):**
 *  Set up channels on slack for hardware, game and Neural Network - http://stgit.dcs.gla.ac.uk/tp3-2018-ese3/dissertation/issues/64
 
 
-*(Minutes from the meeting can be found in the meetings folder)*
+*(Minutes from the meeting can be found in the meetings wiki)*
