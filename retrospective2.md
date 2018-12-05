@@ -30,6 +30,9 @@ We **learnt** the following during the iteration:
 * RNN with object detection
 * Using drivers with python
 * Setting up the raspberry pi
+
+**Other notes**:
+* We decided that the process of using the calendar was not useful as internal communication had improved
  
 **Agenda:**
 * Better communication as a team, using comments on issues and slack channels 
