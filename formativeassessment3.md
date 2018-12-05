@@ -5,27 +5,33 @@
 | Question|Awarded<br>(1-5)|
 |:--|--|
 |Did the team make small, frequent commits to the project SCM? Are all team members contributing to the SCM?|5|
-| Did each commit have an informative log message that had a one sentence summary, explained the rationale for the change in more detail, with a reference to the relevant ticket in the issue management system?|3|
-|Is the project SCM appropriately organised according to project/language conventions?  Are there non-configuration items in the repository (e.g. binaries, compiled documentation)?|4|
+| Did each commit have an informative log message that had a one sentence summary, explained the rationale for the change in more detail, with a reference to the relevant ticket in the issue management system?|4|
+|Is the project SCM appropriately organised according to project/language conventions?  Are there non-configuration items in the repository (e.g. binaries, compiled documentation)?|5|
 |Does the team have established practices for managing concurrent development and conflict resolution, such as feature branching?|5|
 |Other/discretion||
 
 ### Comments   
-Q1: All team members have contributed to the project and made small and frequent commits. Vishrut, however, did not have many commits as he was working on extending own neural network but he participated in other gitlab-related management issues.   
+Q1: All team members have contributed to the project and made small and frequent commits.
+Q2: Every commit had an informative message, with rationale. No ticket references, however.   
+Q3: Everything is appropriately organised. There are no binaries and no irrelevant information there. The .gitignore is set up.   
+Q4: Yes, the team has set those up. There are feature branches for concurrent development.    
 ---
 
 ## Project Planning
 
 | Question|Awarded<br>(1-5)|
 |:--|--|
-|Are the details of ticket (ownership, milestones, issue type, priority etc.) complete in the issue management system?  Are there milestones for each iteration of the project with associated tickets?	|4|
+|Are the details of ticket (ownership, milestones, issue type, priority etc.) complete in the issue management system?  Are there milestones for each iteration of the project with associated tickets?	|5|
 |Are tickets frequently updated during the course of the iteration as tasks are completed, or mostly towards the end of the iteration? Are new tickets created as needed throughout the iteration?	|5|
-|Did the team make realistic estimates of the effort required for the iteration (i.e. were all objectives achieved?)  If not, did the team actively manage the project plan and identify low priority tasks to be removed from the iteration?|4|
+|Did the team make realistic estimates of the effort required for the iteration (i.e. were all objectives achieved?)  If not, did the team actively manage the project plan and identify low priority tasks to be removed from the iteration?|5|
 |Does the project have a wiki page containing key details such as a summary of the project, the locations of issue trackers and SCM systems, and team member contact details and responsibilities?|5|
 |Other/discretion|
 
 ### Comments    
-Q1: Priorities/labels have not been set up yet.   
+Q1: Each ticket has an owner, is assigned to a milestone, has labels and, where appropriate, has a due date. Issues in the backlog also have priorities.   
+Q2: Tickets are constantly being updated and created whenever needed.   
+Q3: All team members worked on their assigned tickets and made progress towards completing them. Unfinished tickets were moved to the iteration and again prioritised.  
+Q4: The project has a wiki page that contains all kinds of documentation. Meetings minutes, demos, wireframes, summary, responsibilities, retrospective minutes.   
 ---
 
 ## Quality Assurance
@@ -35,12 +41,14 @@ Q1: Priorities/labels have not been set up yet.
 |Was every commit tested in a continuous integration environment by executing an automated regression test suite? |5|
 |Do the team immediately fix any broken builds report by the CI environment, or are new features added despite broken builds?|5|
 |Do the team perform code reviews?  Has the team tried pair programming to actively review code?|4|
-|Is the test suite effective (look for evidence from code coverage and/or mutation testing metrics)?  Does the build/test cycle execute quickly (less than 10 minutes).	|N/A|
+|Is the test suite effective (look for evidence from code coverage and/or mutation testing metrics)?  Does the build/test cycle execute quickly (less than 10 minutes).	|2|
 |Other/Discretion||
-|Dissertation build + CI configuration|5|
 
 ### Comments    
 Q1: CI has been set up and working successfully. Every commit was tested and the suite was run.  
+Q2: No builds were broken but the team has not yet written any python tests. The dissertation builds successfully though.   
+Q3: The team did perform code reviews on several merge requests but not on all of them. They have tried pair programming as well.   
+Q4: The test suite only builds and tests the dissertation. The team is yet to test the features they have written. The CI executes quickly.   
 ---
 
 ## Process Improvement
