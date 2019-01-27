@@ -7,6 +7,7 @@
 | 06-11  | [Meeting 2 Agenda](customer-meeting-2-(6~11)-agenda)  | [Meeting 2 Minutes](customer-meeting-3-(6~11)-minutes) |
 | 14-11 | [Meeting 3 Agenda](customer-meeting-3-(14~11)-agenda) | [Meeting 3 Minutes](customer-meeting-3-(14~11)-minutes) |
 | 05-12  | [Meeting 4 Agenda](customer-meeting-4-(5~12)-agenda)  | [Meeting 4 Minutes](customer-meeting-4-(5~12)-minutes) |
+| 22-01  | [Meeting 5 Agenda](customer-meeting-5-(22~01)-agenda)  |[Meeting 5 Minutes](customer-meeting-5-(22~01)-minutes)  |
 
 **Internal meetings:**
 
