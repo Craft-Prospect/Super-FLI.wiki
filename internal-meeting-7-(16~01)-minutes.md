@@ -12,8 +12,8 @@ Andrew:
 Ibrahim:
 *  Still working on joystick and letter spelling
 
-**Worked on during lab**:
-*Created instruction pages(*Conor*)
+**Worked on during lab**:  
+* Created instruction pages(*Conor*)
 
 **Deliverables**:
 * Implement menu system (*Conor*)
