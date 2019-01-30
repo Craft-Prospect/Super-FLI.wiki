@@ -18,5 +18,7 @@ Andrew:
   
 **Worked on during lab:**  
     • Began working on high-score system (*Conor*)  
-    • Begin working on joystick and spelling system(*Ibrahim*)
-    • Continued working on NN (*Andrew*)
+    • Begin working on joystick and spelling system(*Ibrahim*)  
+    • Continued working on NN (*Andrew*)  
+
+(*Gitlab not working, so no issue tracking*)  
