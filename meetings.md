@@ -16,3 +16,6 @@
 * [Internal Meeting 3 (7-11)](internal-meeting-3-(28~11)-minutes)
 * [Internal Meeting 4 (28-11)](internal-meeting-4-(21~11)-minutes)
 * [Internal Meeting 5 (28-11)](internal-meeting-5-(28~11)-minutes) 
+* [Internal Meeting 5 (9-01)](internal-meeting-5-(28~11)-minutes) 
+* [Internal Meeting 5 (16-11)](internal-meeting-5-(28~11)-minutes) 
+* [Internal Meeting 5 (21-11)](internal-meeting-5-(28~11)-minutes) 
