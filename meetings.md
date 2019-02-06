@@ -19,4 +19,4 @@
 * [Internal Meeting 6 (9-01)](internal-meeting-6-(9~01)-minutes) 
 * [Internal Meeting 7 (16-01)](internal-meeting-7-(16~01)-minutes) 
 * [Internal Meeting 8 (21-01)](internal-meeting-8-(21~01)-minutes) 
-* [Internal Meeting 8 (6-02)](internal-meeting-9-(6~02)-minutes) 
+* [Internal Meeting 9 (6-02)](internal-meeting-9-(6~02)-minutes) 
