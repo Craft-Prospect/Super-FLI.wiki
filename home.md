@@ -13,6 +13,7 @@ The aim of this project is to create a Neural Network Powered arcade game based 
 * [Retrospective - Iteration 1  17/10 - 14/11](retrospective1)
 * [Retrospective - Iteration 2  14/11 - 5/12](retrospective2)
 * [Retrospective - Iteration 3  5/12 - 31/01](retrospective3)
+* [Retrospective - Iteration 4  31/01 - 20/02](retrospective4)
 
 **Mentor Assessments** 
 * [Formative Assessment 1 - Oct 2018](formativeassessment1)  
