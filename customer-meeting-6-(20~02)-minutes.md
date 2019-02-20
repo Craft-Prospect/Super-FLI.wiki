@@ -2,11 +2,11 @@
 
 **Discussed:**  
 *  *Game*:  
--- Happy to go with fire  
+-- Happy to go with fire sprite
 -- Try cube sat sprite  
 -- Include URL on Feedback form  
--- For difficulty, increase CPU speed etc  
--- Add an about at the end and option at start screen  
+-- For difficulty, increase CPU speed, reaction times etc  
+-- Add an 'about section' at the end and option at start screen  
 --- Murray will include info  
   
   
