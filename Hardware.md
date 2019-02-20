@@ -13,7 +13,7 @@
 
 [hardwareIdeas.odt](uploads/68bd31dc5f2066df298d50d2c52366c0/hardwareIdeas.odt)
 
-[hardwareBoxSpecification.pdf](uploads/bcf4a10d6a099fd52814dc7667a17ab9/HardwareBoxSpecification.pdf)
+[hardwareBoxSpecification.pdf(uploads/cc5a163409ffe8b4e395d33bf38502c2/hardwareBoxSpecification.pdf)
 
 **Other info:**  
 [RaspberryPi_overview.pdf](uploads/390b16916df3ab440c7f09000055dc1e/RaspberryPi_overview.pdf)
