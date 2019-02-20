@@ -39,6 +39,6 @@
  -- Get logo off Murray
 * NN stick (*High*)
 * Documentation (*High*)
-* Send game proposal (*Medium*)
+* Send box proposal (*Medium*)
 
  
