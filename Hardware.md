@@ -22,9 +22,9 @@ arcade cabinet.
 
 **Disadvantages**:
 *  Reliant on trade shows having screens to plug into.
-*  A visualization of this idea can be seen in the image
 
-[box](uploads/49a967480cb8b2f2c5105dcaf4158d8b/box.png)
+A visualization of this idea can be seen in the image
+![box](uploads/61b3972153b329562cffb279c14f9f09/box.png)
 
 **Cabinet Specifications**:
 The team decided on 3d printing the cabinet enclosure for the Raspberry Pi, microcontroller and the controls i.e. buttons and joystick. The specifications for the cabinet can be found below:
