@@ -14,20 +14,19 @@ box is to provide very easy setup and portability of the game at
 trade shows without the need to carry around a screen or a full
 arcade cabinet. 
 
-**Advantages:**	
-*Easy to set up simply plug and play.
-*Extremely portable, small box, easy to carry around
-*Eliminates the need to buy a screen and/or create a fully integrated arcade cabinet – more complex.
+**Advantages**:	
+*  Easy to set up simply plug and play.
+*  Extremely portable, small box, easy to carry around
+*  Eliminates the need to buy a screen and/or create a fully integrated arcade cabinet – more complex.
 
 
-**Disadvantages:**
-*Reliant on trade shows having screens to plug into.
-
-*A visualization of this idea can be seen in the image
+**Disadvantages**:
+*  Reliant on trade shows having screens to plug into.
+*  A visualization of this idea can be seen in the image
 
 [box](uploads/49a967480cb8b2f2c5105dcaf4158d8b/box.png)
 
-**Cabinet Specifications:**
+**Cabinet Specifications**:
 The team decided on 3d printing the cabinet enclosure for the Raspberry Pi, microcontroller and the controls i.e. buttons and joystick. The specifications for the cabinet can be found below:
 
 [Cabinet](Cabinet)
