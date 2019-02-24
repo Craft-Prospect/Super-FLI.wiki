@@ -24,6 +24,7 @@ arcade cabinet.
 *  Reliant on trade shows having screens to plug into.
 
 A visualization of this idea can be seen in the image
+
 ![box](uploads/61b3972153b329562cffb279c14f9f09/box.png)
 
 **Cabinet Specifications**:
