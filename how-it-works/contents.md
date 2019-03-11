@@ -1,4 +1,4 @@
-*[Fundementals](how-it-works/fundementals)
+*[Fundamentals](how-it-works/fundamentals)
 
 Described below, is ways to change the game code:
 
