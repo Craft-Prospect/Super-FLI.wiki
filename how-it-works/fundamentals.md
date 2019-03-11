@@ -4,7 +4,14 @@ The game uses Sprites to represent in game items *e.g Satellites,Fires,buttons e
 
 These sprites can be considered as classes in Python and act exactly the same. The only difference is there must be an update method in the class. The update method describes how the sprite will change with time and input 
 
-The game itself can be broken into three stages
+The game itself can be broken into three stages:
+* setup()
+* draw()
+* update()
+
+setup() describes what must be done before the current state is run. In the case of the game state, it describes setting up the list of sprites to update as the game runs.
+
+
 
 
 
