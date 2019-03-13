@@ -7,5 +7,5 @@
 * [Constants](how-it-works/constants)
 * [Adding more instructions in  demo video](how-it-works/instructions)
 * [Change level up effects](how-it-works/level)
-* [Reset highscores/Add missing highscores](how-it-works/highscore)
+* [Change score symbol/Reset highscores/Add missing highscores](how-it-works/highscore)
 * [Change starting conditions](how-it-works/starting)
