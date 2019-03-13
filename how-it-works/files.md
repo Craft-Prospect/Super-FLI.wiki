@@ -38,6 +38,14 @@ Here is a brief overview of each file. Inside the files, there is extensive comm
 
 * ```spriteFunc.py``` - contains code for adding new sprites (*clouds and fire*), helper method for NN to add fire data and method for checking fire collisions
 
+* ```sprites.py``` - contains classes for the Satellite(represents both player and cpu), background, clouds, fire, buttons and keys fro onscreen keyboard
+
+* ```stateChange.py``` - contains code for mouse presses and changing between game states (*mainly a lot of if checks*)
+
+* ```tests.py``` - tests for checking game still works. Using [Unit Test framework](https://docs.python.org/3/library/unittest.html)
+
+
+
 
 
 
