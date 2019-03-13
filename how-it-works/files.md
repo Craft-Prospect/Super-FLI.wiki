@@ -18,6 +18,8 @@
 
 * ```keypress.py``` - handles when a key on the keyboard is pressed. Used for states: *menu, game, enter name and instruction demo*. Also handles code for pressing joystick buttons
 
+* ```levels.py``` - describes how the game levels up. AS long as there is unplayed levels defined in constants, the game will level up. (*See [here](how-it-works/level) to change level up effects*)
+
 
 
 
