@@ -6,7 +6,7 @@ The aim of this project is to create a Neural Network Powered arcade game based 
 **Contents**:   
 * [Project Information](project-information)     
 * [Project Description](project-description) 
-* [How the code works](how-it-works/contents)  
+* [How the code works](how-it-works)  
 * [Meetings](meetings) 
 
 **Retrospectives:**
