@@ -5,3 +5,4 @@
 **Described below, is ways to change the game code:**  
 * [States](how-it-works/states)
 * [Constants](how-it-works/constants)
+* [Adding more instructions in  demo video](how-it-works/instructions)
