@@ -1,9 +1,14 @@
 **Note:** The game code uses a feature of python(*and Object oriented languages*) called [Mixins](https://en.wikipedia.org/wiki/Mixin). It is essentially a way of defining a class's methods across multiple files
 
-* constants - this could be considered the settings of the game, explained [here](how-it-works/constants)
+* ```constants.py``` - this could be considered the settings of the game, explained [here](how-it-works/constants)
 
-* demo.py - describes the setup and draw function of the game instruction demo that plays. Linked to updateIns.py
+* ```demo.py``` - describes the setup and draws function of the game instruction demo that plays. Linked to updateIns.py
 
-*drawing.py - describes which draw method to be called
+* ```drawing.py``` - describes which draw method to be called
 
-* game.py - 
+* ```game.py``` -  this is the main file of the game. However, it only contains the init function. Everything else is included via the Mixins
+
+* ```helper.py``` - not part of the Game class. Used for striping the player score of the pound symbol. Also adds name and score to scores.txt file with resorting
+
+* ```highscore.py``` - defines code for drawing hishscore page and feedback page. draw_highscores() displays top ten scores. draw_feedback displays the QR code
+ 
