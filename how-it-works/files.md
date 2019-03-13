@@ -42,10 +42,16 @@ Here is a brief overview of each file. Inside the files, there is extensive comm
 
 * ```stateChange.py``` - contains code for mouse presses and changing between game states (*mainly a lot of if checks*)
 
-* ```tests.py``` - tests for checking game still works. Using [Unit Test framework](https://docs.python.org/3/library/unittest.html)
+* ```tests.py``` - tests for checking game still works. Using [Unit Test framework](https://docs.python.org/3/library/unittest.html) Doesn't have main comments as test names are verbose
 
+* ```updateGame.py``` - describes how the main game updates itself including how the game ends and transitions to game over  
 
+* ```updateIns.py``` - describes how the dynamic instruction demo video updates. ALso contains code that handles the delay of the splash screen
 
+* ```updateKeyboard.py``` - describes how the on_screen keyboard for entering a name after the game over works. Just includes code to make joystick move pointer in step-wise fashion.
+
+* ```updateMenu.py``` - code for making the menu pointers scroll with the joystick
+ 
 
 
 
