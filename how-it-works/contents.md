@@ -1,5 +1,6 @@
-*[Fundamentals](how-it-works/fundamentals)
+Before explaining how the code works and what to modify in the game, it is worth considering the fundamentals of the game library *Arcade*
+* [Fundamentals](how-it-works/fundamentals)
 
 Described below, is ways to change the game code:
 
-*[States](how-it-works/states)
+* [States](how-it-works/states)
