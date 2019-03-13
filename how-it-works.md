@@ -4,3 +4,4 @@ Before explaining how the code works and what to modify in the game, it is worth
 Described below, is ways to change the game code:
 
 * [States](how-it-works/states)
+* [Constants](how-it-works/constants)
