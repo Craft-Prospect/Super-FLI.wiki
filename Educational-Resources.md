@@ -13,6 +13,6 @@ Hardware
 * All hardware required to follow above tutorial:
   * [Link](https://www.ebay.co.uk/itm/Genuine-Hammond-Blue-Black-ABS-Plastic-Enclosure-Project-Box-Case/262466744840?hash=item3d1c3cb208:m:mM-wAAJBnnkhEi7H7wyAaig&frcectupt=true) to for hardware box - size to purchase 193 x 113 x 62mm.
   * [Link](https://www.amazon.co.uk/EG-Encoder-Joystick-Illuminated-Raspberry/dp/B075DFNK24?SubscriptionId=AKIAILSHYYTFIVPWUY6Q&tag=duc08-21&linkCode=xm2&camp=2025&creative=165953&creativeASIN=B075DFNK24) Link for joystick and buttons.
-  *[Link](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1373331?src=raspberrypi) to purchase Raspberry Pi 3 B+
+  * [Link](https://uk.rs-online.com/web/p/processor-microcontroller-development-kits/1373331?src=raspberrypi) to purchase Raspberry Pi 3 B+
 
 
