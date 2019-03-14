@@ -9,6 +9,8 @@
 | 05-12  | [Meeting 4 Agenda](customer-meeting-4-(5~12)-agenda)  | [Meeting 4 Minutes](customer-meeting-4-(5~12)-minutes) |
 | 22-01  | [Meeting 5 Agenda](customer-meeting-5-(22~01)-agenda)  |[Meeting 5 Minutes](customer-meeting-5-(22~01)-minutes)  |
 | 20-02  | [Meeting 6 Agenda](customer-meeting-6-(20~02)-agenda)  |[Meeting 6 Minutes](customer-meeting-6-(20~02)-minutes)  |
+| 06-03  | [Beta Agenda(first round)](customer-meeting-7-(6~03)-agenda)  |[Beta Minutes(first round)](customer-meeting-7-(6~03)-minutes)  |
+| 13-03  | [Beta Agenda(second round)](customer-meeting-8-(13~03)-agenda)  |[Beta Minutes(second round)](customer-meeting-8-(13~03)-minutes)  |
 
 **Internal meetings:**
 
@@ -23,3 +25,7 @@
 * [Internal Meeting 9 (6-02)](internal-meeting-9-(6~02)-minutes) 
 * [Internal Meeting 10 (13-02)](internal-meeting-10-(13~02)-minutes) 
 * [Internal Meeting 11 (19-02)](internal-meeting-9-(19~02)-minutes) 
+* [Internal Meeting 12 (27-02)](internal-meeting-12-(27~02)-minutes)
+* [Internal Meeting 13 (6-03)](internal-meeting-13-(6~03)-minutes)
+* [Internal Meeting 14 (13-03)](internal-meeting-13-(6~03)-minutes) 
+ 
