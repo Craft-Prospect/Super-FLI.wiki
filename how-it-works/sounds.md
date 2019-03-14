@@ -1,1 +1,1 @@
-Each sound has a variable in constants.py
+Each sound has a variable in constants.py. It will have the prefix SND_
