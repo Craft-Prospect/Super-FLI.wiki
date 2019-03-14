@@ -7,3 +7,5 @@
 * Finalise installation guide (*Andrew*)
 * Finalise code documentation, especially explaining changing the code (*for after the handover*) (*Conor*)
 * Write keyboard tests (*Ibrahim*)
+
+(As the beta took up  a large part of the day, no minutes of work done in lab was recorded)
