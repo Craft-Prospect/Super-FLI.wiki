@@ -1,4 +1,4 @@
-Currently it was decided no cabinet would be made. If craft prospect find the game to be of suffice quality they will invest in one
+Decided to create the hardware box as seen in the specification below. Pictures of our box attached.
 
 [cabinet_options.odt](uploads/1d974e08008f452103e8096fec4255b9/cabinet_options.odt)
 
