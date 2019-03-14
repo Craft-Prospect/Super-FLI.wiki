@@ -10,3 +10,4 @@
 * [Change score symbol/Reset highscores/Add missing highscores](how-it-works/highscore)
 * [Change starting conditions](how-it-works/starting)
 * [Change sprite images](how-it-works/sprites)
+* [Change sound effects](how-it-works/sounds)
