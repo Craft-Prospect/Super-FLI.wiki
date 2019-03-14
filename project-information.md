@@ -13,10 +13,17 @@ We will follow an agile development process
 **Roles**  
 * Andrew   - Project Manager & Customer Liaison  
 * Conor    - Librarian & Secretary
-* Vishrut  - Tool Smith & Test Manager  
 * Ibrahim  - Quality Assurer & Chief Architect
+* Vishrut  - Tool Smith & Test Manager  
 
-Additional coding roles will be assigned after initial project design and planning
+
+**Additional roles**
+* Andrew - Neural Network - research, development & integration
+* Conor - Main game code development 
+* Ibrahim - Hardware - development & code 
+
+
+
 
 **Communication**
 *  Using slack for internal formal communication including Monday and Friday stand-ups
