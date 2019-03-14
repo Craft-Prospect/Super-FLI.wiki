@@ -49,8 +49,6 @@ Here is a brief overview of each file. Inside the files, there is extensive comm
 * ```updateIns.py``` - describes how the dynamic instruction demo video updates. ALso contains code that handles the delay of the splash screen
 
 * ```updateKeyboard.py``` - describes how the on_screen keyboard for entering a name after the game over works. Just includes code to make joystick move pointer in step-wise fashion.
-
-* ```updateMenu.py``` - code for making the menu pointers scroll with the joystick
  
 
 
