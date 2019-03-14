@@ -5,7 +5,7 @@
 **Described below, is ways to change the game code:**  
 * [States](how-it-works/states)
 * [Constants](how-it-works/constants)
-* [Adding more instructions in  demo video](how-it-works/instructions)
+* [Changing demo video timing/Adding/Removing instructions in demo video](how-it-works/instructions)
 * [Change level up effects](how-it-works/level)
 * [Change score symbol/Reset highscores/Add missing highscores](how-it-works/highscore)
 * [Change starting conditions](how-it-works/starting)
