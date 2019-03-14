@@ -18,10 +18,10 @@ We will follow an agile development process
 
 
 **Additional roles**
-* Andrew - Neural Network - research, development & integration
+* Andrew - Neural Network - research, development & real-time integration with game
 * Conor - Main game code development 
 * Ibrahim - Hardware - development & code 
-
+* Vishrut - 3D printing and research
 
 
 
