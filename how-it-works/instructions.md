@@ -1,8 +1,8 @@
-To change the timing of an instruction, identify the relevant state and go to updateIns.py. The inside the elif statements, find the method call to self.counting() and change the number according (*bigger number causes a longer wait*)
-
 The demo instructions are controlled in demo.py and updateIns.py
 
-If more or less state are needed, the following has to be done:
+To change the timing of an instruction, identify the relevant state and go to updateIns.py. The inside the elif statements, find the method call to self.counting() and change the number according (*bigger number causes a longer wait*)
+
+If more or less states are needed, the following has to be done:
 
 * Update the constants.py to include the number of states you need *e.g add INS10 = 20 or remove INS9 = 19*
 
