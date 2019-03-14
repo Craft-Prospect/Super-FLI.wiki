@@ -9,4 +9,4 @@ Each method should have it's own on draw. If variables need creating or resettin
 * **How the states transition is handled in *stateChange.py***  
 StateChange is called when a button on the joystick is pressed or the mouse is clicked. Changing states is handled by a series of if statements. When changing states, the state to be changed may have a setup() function that needs to be called. This should be run before changing self.current_state.
 
-To add a new state, each of the functions about needs to be implemented and inserted into the stateChange function. Most states are sequential so it would be advised to change the relevant numbers to match, especially for the demo sequence video, which heavily relies on the sequence
+To add a new state, each of the functions above needs to be implemented. Then an elif needs to be inserted into the stateChange function to highlight where this state should be. Most states are sequential so it would be advised to change the relevant numbers to match, especially for the demo sequence video, which heavily relies on the sequence
