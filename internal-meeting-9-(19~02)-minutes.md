@@ -2,10 +2,10 @@
 **Absent:** Vishrut
 
 ***Stand-up***  
-*  NN run alongside game (*Andrew*)  
+*  NN runs alongside game (runs on start up) (*Andrew*)  
 *  NN recognises real fires (*Andrew*)  
 
 ***Done during lab:***  
 *  Documents for customer day (*Andrew*)  
 *  Merge joystick control into game (*Ibrahim*)  
-*  Created video of game on pi (*Conor & Ibrahim*)
+*  Created video of game on pi for customer day (*Conor & Ibrahim*)
