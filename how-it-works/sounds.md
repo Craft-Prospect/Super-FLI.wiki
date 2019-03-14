@@ -1,0 +1,1 @@
+Each sound has a variable in constants.py
