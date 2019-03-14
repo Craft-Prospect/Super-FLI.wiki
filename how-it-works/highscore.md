@@ -3,4 +3,4 @@
 
 ```Name : £score```
 
-* £ can be replaced by any symbol, via SYMBOL in constants
+* £ can be replaced by any symbol, via SYMBOL in constants.py. The size the score increases by is also included in constants.py as SCOREINC
