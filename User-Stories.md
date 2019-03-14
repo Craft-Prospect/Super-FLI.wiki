@@ -8,7 +8,7 @@
 
 **As** Craft Prospect, **we want** to be able to carry it, **so that** we can bring it to business conventions
 
-**As** a User, **I want** to educated on neural networks, **so that** I understand Craft Prospect technologies 
+**As** a User, **I want** to be educated on neural networks, **so that** I understand Craft Prospect technologies 
 
        
 ** *Non-Functional* **    
