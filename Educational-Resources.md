@@ -8,7 +8,7 @@ Neural Network
 
 Hardware 
 
-* This [video](https://www.youtube.com/watch?v=iJSA43vKzS0) was the main tutorial followed in putting all the hardware together into the arcade box.
+* This [video](https://www.youtube.com/watch?v=iJSA43vKzS0) was the main tutorial followed for creating the hardware box.
 
 * All hardware required to follow above tutorial:
   * [Link](https://www.ebay.co.uk/itm/Genuine-Hammond-Blue-Black-ABS-Plastic-Enclosure-Project-Box-Case/262466744840?hash=item3d1c3cb208:m:mM-wAAJBnnkhEi7H7wyAaig&frcectupt=true) to for hardware box - size to purchase 193 x 113 x 62mm.
