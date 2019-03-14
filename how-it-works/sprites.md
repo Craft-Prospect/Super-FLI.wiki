@@ -1,0 +1,1 @@
+Each sprite has an image files associated with it and can be found in constants.py
