@@ -1,1 +1,1 @@
-Each sprite has an image files associated with it and can be found in constants.py
+Each sprite has an image files associated with it and can be found in constants.py. It will have the prefix IMG_
