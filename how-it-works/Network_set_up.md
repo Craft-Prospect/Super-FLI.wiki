@@ -1,0 +1,3 @@
+These URLs can also be found in the "Educational Resouces" section of the wiki but here we have more of an explanation of what they were used for.
+
+To get started, follow [this](https://medium.com/@manivannan_data/how-to-train-yolov2-to-detect-custom-objects-9010df784f36?fbclid=IwAR12Y-QS-HPBDWr_UbFHf3DS4SwcK1VkaGN865ExO5EAkaDxnbYCL7wr6jw) tutorial until you get to the first result (object detection using a picture of a dog). Doing this you are understanding what files YOLO uses while its running and also a basic set-up of a YOLO neural network.
