@@ -1,0 +1,1 @@
+THe only thing that needs to be changed on the pi or laptop is the constants.py file. The lines at the start 
