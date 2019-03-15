@@ -1,0 +1,3 @@
+These URLs can also be found in the "Educational Resouces" section of the wiki but here we have more of an explanation of what they were used for.
+
+To create a custom data-set you need a labelling tool and at least 800 images. To generate the images I would recommend taking automatic screenshots while the game is running, to get the number of images fast. Use [this](https://github.com/puzzledqs/BBox-Label-Tool) labeling tool and the second half of [this](https://medium.com/@manivannan_data/how-to-train-yolov2-to-detect-custom-objects-9010df784f36?fbclid=IwAR12Y-QS-HPBDWr_UbFHf3DS4SwcK1VkaGN865ExO5EAkaDxnbYCL7wr6jw) tutorial. Starting from the *Data Annotation* section.
