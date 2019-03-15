@@ -1,1 +1,1 @@
-THe only thing that needs to be changed on the pi or laptop is the constants.py file. The lines at the start 
+The only thing that needs to be changed on the pi or laptop is the constants.py file. The lines at the start explain which to uncomment. It ill just be RASP and COMMAND
