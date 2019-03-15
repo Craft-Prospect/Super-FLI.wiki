@@ -2,6 +2,7 @@
 * [Fundamentals](how-it-works/fundamentals)
 * [Description of what each file is for](how-it-works/files)  
 * [Running on Pi vs Laptop](how-it-works/piLaptop)
+* [Tests](how-it-works/Testing)
 
 **Described below, is ways to change the game code:**  
 * [States](how-it-works/states)
@@ -17,5 +18,5 @@
 **Described below, is how to adapt our neural network and how it's integrated with our game:**
 * [Set up](how-it-works/Network_set_up)
 * [Creating a Data-set](how-it-works/Creating a Data-set for the Network)
-* [Training](Training with your Custom Data-set)
-* [Game Integration](How the network works with the game)
+* [Training](how-it-works/Training_with_our_Custom_Data-set)
+* [Game Integration](how-it-works/How_the_network_works_with_the_game)
