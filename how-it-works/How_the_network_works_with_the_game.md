@@ -1,0 +1,3 @@
+The network commands within the game use a python library called *subprocess*. This allows the network to run in parallel with the game so there is no lag affecting the user. The network also simulates real-world satellite systems as it looks slightly ahead of time so the CPU knows where the next fire is located. 
+
+The image.c file located in *src/* within the tiny-yolo directory has been adapted to output the coordinates of the object it detects. These coordinates are written into a file located in the *Game/* directory called *NNData/* the game reads this file during gameplay and places a sprite using the generated coordinates.
