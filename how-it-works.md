@@ -1,6 +1,7 @@
 **Before explaining how the code works and what to modify in the game, it is worth considering the fundamentals of the game library *Arcade***  
 * [Fundamentals](how-it-works/fundamentals)
 * [Description of what each file is for](how-it-works/files)  
+* [Running on Pi vs Laptop](how-it-works/piLaptop)
 
 **Described below, is ways to change the game code:**  
 * [States](how-it-works/states)
