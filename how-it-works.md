@@ -15,7 +15,7 @@
 * [Change sound effects](how-it-works/sounds)
 
 
-**Described below, is how to adapt our neural network and how it's integrated with our game:**
+**Described below, is how to adapt a neural network and how it can be integrated with our game:**
 * [Set up](how-it-works/Network_set_up)
 * [Creating a Data-set](how-it-works/Creating a Data-set for the Network)
 * [Training](how-it-works/Training_with_our_Custom_Data-set)
