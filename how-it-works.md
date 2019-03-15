@@ -11,3 +11,10 @@
 * [Change starting conditions](how-it-works/starting)
 * [Change sprite images](how-it-works/sprites)
 * [Change sound effects](how-it-works/sounds)
+
+
+**Described below, is how to adapt our neural network and how it's integrated with our game**
+* [Set up] (how-it-works/Network_set_up)
+* [Creating a Data-set] (how-it-works/Creating a Data-set for the Network)
+* [Training] (Training with your Custom Data-set)
+* [Game Integration] (How the network works with the game)
