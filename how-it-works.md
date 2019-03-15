@@ -18,5 +18,5 @@
 **Described below, is how to adapt a neural network and how it can be integrated with our game:**
 * [Set up](how-it-works/Network set up)
 * [Creating a Data-set](how-it-works/Creating a Data-set for the Network)
-* [Training](how-it-works/Training with our Custom Data-set)
+* [Training](how-it-works/Training with your Custom Data-set)
 * [Game Integration](how-it-works/How the network works with the game)
