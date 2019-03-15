@@ -6,4 +6,4 @@ To start training your tiny-yolo network use the last section of [this](https://
 
 Your trained weights will be created in the *backup/* folder.
 
-[Final Step](how-it-works/How_the_network_works_with_the_game)
+[Final Step](how-it-works/How the network works with the game)
