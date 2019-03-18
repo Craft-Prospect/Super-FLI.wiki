@@ -22,7 +22,7 @@ We **learnt** the following during the iteration:
 * XVFB (*for headless tests*)
 
 **Other notes**:
-* In person stand ups were hard to organise on the fly last iteration. We have now scheduled iterations for Mondays
+* In person stand ups were hard to organise on the fly last iteration. We have now scheduled stand ups for Mondays
 
 **Linked issues:**
 * Using NN stick (http://stgit.dcs.gla.ac.uk/tp3-2018-ese3/dissertation/issues/145)
